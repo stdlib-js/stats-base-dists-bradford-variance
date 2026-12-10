@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`1c689f5`](https://github.com/stdlib-js/stdlib/commit/1c689f54a7f5b3f7194c0dc498c661ef8beac7a4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/variance` [(#17240)](https://github.com/stdlib-js/stdlib/pull/17240) _(by naman goyal)_
 -   [`8671d2a`](https://github.com/stdlib-js/stdlib/commit/8671d2ad524570f6f9af8f4aead6a9faaa4683b8) - **test:** migrate `stats/base/dists/bradford/variance` to ULP-based assertions [(#15528)](https://github.com/stdlib-js/stdlib/pull/15528) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
 -   [`749de6f`](https://github.com/stdlib-js/stdlib/commit/749de6f8c437bf7daad8413ff86175781c934df2) - **bench:** refactor to use string interpolation in `stats/base/dists/bradford` [(#10234)](https://github.com/stdlib-js/stdlib/pull/10234) _(by Vishal Gaikwad)_
@@ -26,10 +27,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
 -   Vishal Gaikwad
+-   naman goyal
 
 </section>
 
